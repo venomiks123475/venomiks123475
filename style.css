@@ -140,3 +140,9 @@ nav ul{
 .obrazek{
     list-style-image: url('img/pięciokąt.jpg');
 }
+strong{
+    display:block;
+}
+span{
+    color:violet ;
+}
