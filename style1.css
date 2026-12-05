@@ -1,0 +1,21 @@
+:root{
+    background-color:blanchedalmond;
+}
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+nav a{
+    font-size: 24px;
+    text-decoration: none;
+    color:black;
+}
+nav{
+    text-align: right;
+}
+img{
+    width:100px;
+    height:100px;
+}
